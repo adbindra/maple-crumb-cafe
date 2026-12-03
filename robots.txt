@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /teasoft-site.json
 
 Sitemap: https://adbindra.github.io/maple-crumb-cafe/sitemap.xml
